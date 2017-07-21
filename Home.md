@@ -1,4 +1,4 @@
-The recent release of the byMarc.Net4.MvcControls.DropDownCheckBoxList package has separated the CSS styles.  A default set of CSS styles has been included but must be added to the screens.
+Release 2017.721.1 of the byMarc.Net4.MvcControls.DropDownCheckBoxList package has separated the CSS styles.  A default set of CSS styles has been included.  If you are upgrading the package to the latest version, you will need to link the default style sheet or create your own.
 
 <link href="~/Content/byMarc/DropDownCheckBoxList/byMarc.DropDownCheckBoxList.css" rel="stylesheet" />
 
