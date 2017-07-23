@@ -14,6 +14,8 @@ Revision History
 
 2017.721.2 (deprecated)
 - Clicking outside of the drop down now collapses the drop down.
+- JavaScript functions names now all have a byMarc_ddcbl prefix to prevent namespace collisions.
+- CSS class names now all have a byMarc-ddcbl prefix to prevent namespace collisions.
 
 2017.721.1 (breaking change)
 - Added label element for the Select All item.  This now allows the clicking of the label to check and uncheck the Select All item.
