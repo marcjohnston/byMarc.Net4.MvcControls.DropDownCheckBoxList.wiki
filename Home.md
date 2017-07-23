@@ -1,5 +1,9 @@
 Revision History
 
+2017.723.1
+- Fixed defect with initial value having additional delimiter.
+- Assembly version number corrected.
+
 2017.722.1
 - Click outside is now considered a cancel operation that restores the selection.  
 - Converted the htmlAttributes parameter into an anonymous class of options.  This will help to ensure backwards compatibility when adding new features.
