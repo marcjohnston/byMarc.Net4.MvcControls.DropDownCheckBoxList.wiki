@@ -1,4 +1,23 @@
-Release 2017.721.1 of the byMarc.Net4.MvcControls.DropDownCheckBoxList package has separated the CSS styles.  A default set of CSS styles has been included.  If you are upgrading the package to the latest version, you will need to link the default style sheet or create your own.
+Revision History
+
+2017.722.1
+- Click outside is now considered a cancel operation that restores the selection.  
+- Converted the htmlAttributes parameter into an anonymous class of options.  This will help to ensure backwards compatibility when adding new features.
+- Deprecated the defaultText option as it has been replaced by the noSelectionText option.  The option has been maintained for backwards compatibility.
+- Added noSelectionText option.
+- Added allSelectionText option.
+- Added allowNoSelection option.  This option disables the Ok button and applies a different css style when there are no items selected.
+- Fixed bug that caused the Select All checkbox to be out of synch during cancellation.
+
+2017.722.3
+- A bug fix for the click outside collapse feature was fixed.
+
+2017.721.2 (deprecated)
+- Clicking outside of the drop down now collapses the drop down.
+
+2017.721.1 (breaking change)
+- Added label element for the Select All item.  This now allows the clicking of the label to check and uncheck the Select All item.
+- Separated the CSS styles.  A default set of CSS styles has been included.  If you are upgrading the package to the latest version, you will need to link the default style sheet or create your own.
 
 <link href="~/Content/byMarc/DropDownCheckBoxList/byMarc.DropDownCheckBoxList.css" rel="stylesheet" />
 
