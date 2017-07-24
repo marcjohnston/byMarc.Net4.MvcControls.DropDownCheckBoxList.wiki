@@ -1,5 +1,11 @@
 Revision History
 
+2017.723.2
+- Input box border color changed from black to dark grey.
+- Drop down div border color changed from black to dark grey.
+- Variables and parameters consolidated into a single anonymous object.
+- Fixed defect with noSelectionsText and allSelectionsText options.
+
 2017.723.1
 - Fixed defect with initial value having additional delimiter.
 - Assembly version number corrected.
