@@ -1,5 +1,9 @@
 Revision History
 
+2017.725.2
+- The entire DOM is now created using javascript.
+- C# values are now passed to javascript via Json.
+
 2017.723.2
 - Input box border color changed from black to dark grey.
 - Drop down div border color changed from black to dark grey.
