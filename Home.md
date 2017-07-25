@@ -6,6 +6,9 @@ Revision History
 - Variables and parameters consolidated into a single anonymous object.
 - Fixed defect with noSelectionsText and allSelectionsText options.
 
+2017.725.2
+- The control now uses javascript to create the entire DOM. Json is now used to encode the C# data into javascript.  Performance improvements to follow.
+
 2017.723.1
 - Fixed defect with initial value having additional delimiter.
 - Assembly version number corrected.
