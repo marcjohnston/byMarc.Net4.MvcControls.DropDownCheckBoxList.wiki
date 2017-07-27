@@ -1,5 +1,9 @@
 Revision History
 
+2017.727.1
+- The autoSort feature has been moved from MVC to javascript.
+- A bug in the creation of the select list items using the value property for text has been fixed.
+
 2017.725.2
 - The entire DOM is now created using javascript.
 - C# values are now passed to javascript via Json.
