@@ -1,5 +1,9 @@
 Revision History
 
+2017.727.2
+- All DOM scanning for elements by ID or name has been removed.  Instances of all referenced elements are now stored in the data variable.  All calls to the getElementById and getElementByName methods have been removed.  This significantly improves the performance for screens with a lot of elements.  As a result, no controls have the ID attribute set.  This also reduces the amount of javascript code.
+- The byMarc-ddcbl-selectAllInput CSS style was merged with the byMarc-ddcbl-checkbox CSS style and removed.
+
 2017.727.1
 - The autoSort feature has been moved from MVC to javascript.
 - A bug in the creation of the select list items using the value property for text has been fixed.
