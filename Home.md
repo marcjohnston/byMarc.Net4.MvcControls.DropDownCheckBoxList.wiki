@@ -1,8 +1,47 @@
 Revision History
 
+2017.728.1
+- The control now only uses a single element for the drop-down button.
+- The drop-down button now uses a CSS style to specify the image.  This allows the application to override the image.
+- The down-down button now specifies multiple class names for the drop-down button depending on the current state of the control.  This allows the application to specify different images for different mode.  The modes supported are:
+    - byMarc-ddcbl-button-collapsed - when the control is collapsed
+    - byMarc-ddcbl-button-expanded - when the control is expanded
+    - byMarc-ddcbl-button-collapsed-all - when the control is collapsed and all select list items are selected
+    - byMarc-ddcbl-button-collapsed-some - when the control is collapsed and some select list items are selected
+    - byMarc-ddcbl-button-collapsed-none - when the control is collapsed and no select list items are selected
+    - byMarc-ddcbl-button-expanded-all - when the control is expanded and all select list items are selected
+    - byMarc-ddcbl-button-expanded-some - when the control is expanded and some select list items are selected
+    - byMarc-ddcbl-button-expanded-none - when the control is expanded and no select list items are selected
+    - byMarc-ddcbl-button-all - when all of the select list items are selected
+    - byMarc-ddcbl-button-some - when some of the select list items are selected
+    - byMarc-ddcbl-button-none - when none of the select list items are selected
+    - byMarc-ddcbl-button-collapsed-notAll - when the control is collapsed and either none or some of the select list items are selected
+    - byMarc-ddcbl-button-collapsed-notSome - when the control is collapsed and either all or none of the select list items are selected
+    - byMarc-ddcbl-button-collapsed-notNone - when the control is collapsed and either all of some of the select list items are selected
+    - byMarc-ddcbl-button-expanded-notAll - when the control is expanded and either none or some of the select list items are selected
+    - byMarc-ddcbl-button-expanded-notSome - when the control is expanded and either all or none of the select list items are selected
+    - byMarc-ddcbl-button-expanded-notNone - when the control is expanded and either all of some of the select list items are selected
+    - byMarc-ddcbl-button-notAll - when either none or some of the select list items are selected
+    - byMarc-ddcbl-button-notSome - when either all or none of the select list items are selected
+    - byMarc-ddcbl-button-notSone - when either all of some of the select list items are selected
+- The data variable now has a isCollapsed property that indicates when the control is collapsed or expanded.
+- The data variable now has a allSelected property that indicates whether or not all select list items are selected.
+- The data variable now has a noneSelected property that indicates whether or not no select list items are selected.
+
 2017.727.2
 - All DOM scanning for elements by ID or name has been removed.  Instances of all referenced elements are now stored in the data variable.  All calls to the getElementById and getElementByName methods have been removed.  This significantly improves the performance for screens with a lot of elements.  As a result, no controls have the ID attribute set.  This also reduces the amount of javascript code.
 - The byMarc-ddcbl-selectAllInput CSS style was merged with the byMarc-ddcbl-checkbox CSS style and removed.
+- The data variable now has an okButtonElement property that references the ok button.
+- The data variable now has an cancelButtonElement property that references the cancel button.
+- The createDropDownCheckBoxList method now accepts a one of two properties that allows it to append the control to an existing item in the DOM.
+    - If the containerElementName has a string value, the a getElementById call will be used to retrieve an element from the DOM.  The retrieved element reference will be stored in the containerElement property.  Any existing value in the containerElement will be clobbered.  If the value is null, this step will be skipped.
+    - If the containerElement property has a value, the drop-down checkbox list control will be appended as a child to it.
+- The data variable now has an element property that references the parent element containing the drop-down checkbox list control.
+- The data variable now has an selectAllElement property that references the (Select All) checkbox.
+- The data variable now has an dropDownTableRow property that references the table row (TR) element that is used to implement the drop-down.
+- The data variable now has an buttonElement property that references the drop-down button.
+- The data variable now has an displayElement property that references the element that displays the user text.
+- The data variable now has an inputElement property that references the element that hidden input that stores the current value of the control.
 
 2017.727.1
 - The autoSort feature has been moved from MVC to javascript.
