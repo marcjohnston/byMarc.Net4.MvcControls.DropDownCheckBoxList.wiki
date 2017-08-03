@@ -1,5 +1,8 @@
 Revision History
 
+2017.802.1
+- The control now wraps the byMarc.JS.dropDownCheckBoxList control.  Please refer to the byMarc.JS.dropDownCheckBoxList component for updated details.
+
 2017.728.1
 - The control now only uses a single element for the drop-down button.
 - The drop-down button now uses a CSS style to specify the image.  This allows the application to override the image.
